@@ -47,3 +47,9 @@ bun run multi1
 
 This project was created using `bun init` in bun v1.4.2.
 [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+
+## メモ
+
+Bun で SDK 0.7.0 を使うとエラーになる。
+
+[0.7.0 fails every request on Bun with "TypeError: Body already used" (bufferResponse) · Issue #20 · typesafe-ai/typesafe-sdk-js](https://github.com/typesafe-ai/typesafe-sdk-js/issues/20)
