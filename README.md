@@ -36,7 +36,7 @@ billing
 ```sh
 # Playground の Noul のサンプル「ホットドックはサンドイッチか?」を API で
 bun run noul1
-bun run noul2 # placefolder 使用
+bun run noul2 # placeholder 使用
 bun run noul3 # 並列問い合わせ
 # noul1 を改造して、日本語のテスト「バナナはおやつに入りますか?」
 bun run j-noul1 # おやつ判定されたけど、ちゃんと理解してるかわからん...

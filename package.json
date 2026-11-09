@@ -11,10 +11,10 @@
 		"noul3": "bun run src/noul3.ts",
 		"j-noul1": "bun run src/j-noul1.ts",
 		"multi1": "bun run src/multi1.ts",
-		"format": "oxfmt",
-		"lint": "oxlint .",
-		"lint-tsc": "tsc --noEmit",
-		"check": "oxlint . && oxfmt"
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@typesafe-ai/sdk": "^0.7.0"
